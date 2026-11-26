@@ -1,0 +1,31 @@
+# Python environments and caches
+.venv/
+.venv-*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+/secrets/
+*service-account*.json
+*firebase-adminsdk*.json
+
+# Generated deployment output
+public/
+.firebase/
+
+# Logs and temporary files
+*.log
+*.tmp
+.backend-url.tmp
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
