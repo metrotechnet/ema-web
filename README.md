@@ -1,46 +1,45 @@
 # EMA Web
 
-Static landing frontend for EMA, deployed on Firebase Hosting.
+Site public/landing page d'EMA, déployé sur Firebase Hosting.
 
-## Project Layout
+## Structure
 
-- `templates/index.html`: source landing page template
-- `static/`: source assets (CSS, JS, images, locales)
-- `public/`: generated deploy bundle used by Firebase Hosting
-- `deploy-frontend.bat`: builds `public/` and deploys to Firebase
-- `firebase.json`: Firebase Hosting config
-- `.firebaserc`: local Firebase project alias
+- `templates/index.html` : page source
+- `static/` : CSS, JavaScript, images et locales sources
+- `public/` : bundle généré pour Firebase
+- `serve_frontend.py` : serveur de développement Python
+- `deploy-frontend.bat` : reconstruction puis déploiement
 
-## Local Run
+## Démarrage local
 
-### Option 1: simple local static server
+```powershell
+.\start-frontend.ps1
+```
+
+ou :
 
 ```powershell
 python serve_frontend.py
 ```
 
-### Option 2: PowerShell helper
+## Déploiement
 
 ```powershell
-./start-frontend.ps1
+.\deploy-frontend.bat
 ```
 
-## Deploy
+Le script reconstruit `public/` en copiant le template et les assets sources,
+puis exécute Firebase Hosting.
 
-Deploy to the configured Firebase project:
+## Règles de maintenance
 
-```powershell
-./deploy-frontend.bat
-```
+- modifier `templates/` et `static/`, pas `public/`
+- régénérer `public/` avant déploiement
+- conserver une dépendance minimale envers le backend
+- ne pas copier de secrets dans les assets statiques
 
-The script:
+## Dépendances avec les autres sous-projets
 
-1. Rebuilds `public/`
-2. Copies `templates/index.html` to `public/index.html`
-3. Copies `static/` to `public/static/`
-4. Runs `firebase deploy --only hosting`
-
-## Notes
-
-- Edit source files in `templates/` and `static/`, not directly in `public/`.
-- Re-run `deploy-frontend.bat` after frontend changes.
+- `ema-gui` sert l'application EMA principale.
+- `ema-dev` fournit les APIs et services backend.
+- `ema-admin` est une interface distincte et ne fait pas partie du site public.
