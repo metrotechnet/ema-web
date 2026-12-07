@@ -48,46 +48,43 @@
       "p2": "Su objetivo es transformar la experiencia tácita en conocimiento explícito, sin imponer a la persona usuaria la redacción de una documentación completa."
     },
     "usage": {
-      "title": "Cómo funciona"
+      "title": "Un recorrido en 3 etapas simples"
     },
     "how": {
-      "subtitle": "Un recorrido en 4 etapas.",
+      "subtitle": "Un recorrido en 3 etapas simples.",
+      "ariaLabel": "Recorrido del usuario en tres etapas",
       "detailsToggle": "Ver puntos clave",
-      "nodeLabelDiscover": "Descubrimiento",
-      "nodeLabelPlan": "Entrevista",
-      "nodeLabelInterview": "Validación",
+      "nodeLabelDiscover": "Documentar",
+      "nodeLabelPlan": "Publicar",
       "nodeLabelSummary": "Compartir",
-      "step1Title": "Paso 1 - Descubrimiento",
-      "step1Intro": "Empieza aclarando el tema y su alcance antes de iniciar la entrevista.",
-      "step1Point1": "Define la experiencia, la trayectoria o el proceso que deseas documentar.",
-      "step1Point2": "EMA te hace algunas preguntas para entender mejor tu intención y el contexto.",
-      "step1Point3": "EMA te propone luego un plan de trabajo que estructura los principales temas por explorar.",
-      "step2Title": "Paso 2 - Entrevista",
-      "step2Intro": "Profundiza en tu experiencia mediante una conversación guiada y natural.",
-      "step2Point1": "Responde a las preguntas sugeridas por EMA o conversa libremente sobre tu tema.",
-      "step2Point2": "EMA toma notas, estructura la información recopilada y analiza los archivos que agregas.",
-      "step2Point3": "Consulta el resumen de la entrevista y corrígelo si es necesario.",
-      "step3Title": "Paso 3 - Validación",
-      "step3Intro": "Asegúrate de que los conocimientos recopilados reflejen fielmente tu experiencia.",
-      "step3Point1": "Interroga a EMA para verificar su comprensión de tu experiencia.",
-      "step3Point2": "Confirma la información correcta y corrige aquello que deba ajustarse.",
-      "step3Point3": "Completa los elementos faltantes para obtener un conocimiento fiable y listo para compartir.",
-      "step4Title": "Paso 4 - Compartir",
-      "step4Intro": "Haz que tu experiencia esté disponible para las personas que la necesitan.",
-      "step4Point1": "Comparte una experiencia o un grupo de experiencias con las personas que elijas.",
-      "step4Point2": "Las personas autorizadas pueden consultar a EMA para acceder al conocimiento compartido.",
-      "step4Point3": "Sigue enriqueciendo tu memoria documentando y compartiendo nuevas experiencias."
+      "step1Title": "Paso 1 - Documentar",
+      "step1Intro": "Documenta tu experiencia mediante una entrevista guiada por EMA.",
+      "step1Point1": "Define el tema, la experiencia o el proceso que quieres transmitir.",
+      "step1Point2": "Responde a las preguntas de EMA y agrega los documentos útiles.",
+      "step1Point3": "Revisa las síntesis para obtener una experiencia estructurada y fiable.",
+      "step2Title": "Paso 2 - Publicar",
+      "step2Intro": "Publica la ficha de experiencia en la memoria consultable de EMA.",
+      "step2Point1": "Valida el contenido final de la ficha de experiencia.",
+      "step2Point2": "Publica el conocimiento para que pueda consultarse.",
+      "step2Point3": "Mantén esta experiencia actualizada cuando sea necesario.",
+      "step3Title": "Paso 3 - Compartir",
+      "step3Intro": "Haz que tu experiencia esté disponible para las personas que la necesitan.",
+      "step3Point1": "Comparte una experiencia o un grupo con las personas autorizadas.",
+      "step3Point2": "Las personas autorizadas pueden consultar a EMA sobre el conocimiento compartido.",
+      "step3Point3": "Ajusta o revoca los accesos en cualquier momento."
     },
     "faq": {
       "title": "FAQ",
-      "q1": "¿Se puede capturar todo tipo de conocimientos?",
-      "a1": "Sí. EMA usa sus capacidades de análisis y su conocimiento general para proponerte un plan de trabajo adaptado a tu área, a tu experiencia y a lo que quieres documentar.",
-      "q2": "¿Se puede compartir un grupo de conocimientos?",
-      "a2": "Sí. Agrupa tus conocimientos por temas y luego comparte el grupo. La persona que reciba la invitación podrá consultar a EMA sobre todo el conocimiento contenido en ese tema seleccionando el grupo. También podrá seleccionar una experiencia concreta para obtener respuestas más específicas.",
-      "q3": "¿Se pueden adjuntar distintos tipos de documentos?",
-      "a3": "Sí. Ya sean documentos PDF, Word, texto o Excel, EMA puede extraer la información relevante e incorporarla a su base de conocimiento. También puedes adjuntar formularios u otros documentos de referencia para enriquecer la experiencia compartida y ayudar a las personas que la consultan.",
-      "q4": "¿Los documentos y la información están seguros?",
-      "a4": "Sí. La información y los archivos se conservan en una plataforma segura. Tú controlas con quién compartes tus conocimientos y puedes retirar el acceso en cualquier momento. Así mantienes el control sobre tus conocimientos, tus documentos y quién puede acceder a ellos."
+      "q1": "¿Cuánto tiempo se necesita para documentar una experiencia?",
+      "a1": "Depende de su complejidad, pero EMA avanza por temas y permite reanudar una entrevista en curso. Una experiencia suele estructurarse en algunas sesiones enfocadas.",
+      "q2": "¿Se puede reanudar o modificar una experiencia ya publicada?",
+      "a2": "Sí. Una experiencia puede completarse, corregirse y volver a publicarse sin reiniciar todo el proceso.",
+      "q3": "¿Puede EMA responder a partir de varias experiencias?",
+      "a3": "Sí. Las experiencias pueden agruparse para permitir búsquedas dentro de un conjunto de conocimientos.",
+      "q4": "¿Qué sucede cuando una persona deja la organización?",
+      "a4": "La experiencia publicada sigue disponible según los permisos definidos por la organización, facilitando la continuidad operativa y la transferencia de conocimiento.",
+      "q5": "¿EMA reemplaza a los expertos humanos?",
+      "a5": "No. EMA ayuda a capturar, organizar y consultar conocimientos. Los expertos siguen siendo responsables de validar la información y tomar decisiones."
     },
     "video": {
       "title": "Video de presentación",
@@ -119,7 +116,8 @@
         "feature1": "Hasta 100 sesiones",
         "feature2": "Compartición de experiencia ilimitada",
         "feature3": "Soporte prioritario",
-        "feature4": "Almacenamiento total de archivos: 2 GB"
+        "feature4": "Almacenamiento total de archivos: 2 GB",
+        "feature5": "Uso de IA facturado según el consumo"
       },
       "enterprise": {
         "name": "Enterprise",
@@ -127,7 +125,8 @@
         "description": "Para grandes organizaciones.",
         "feature1": "Roles y permisos personalizados",
         "feature2": "Colaboración en equipo",
-        "feature3": "Integraciones de EMA con Slack, Teams y Google Workspace"
+        "feature3": "Integraciones de EMA con Slack, Teams y servidores MCP",
+        "feature4": "Uso de IA facturado según el consumo"
       },
       "pilotTitle": "Proyecto piloto",
       "title": "Proyecto piloto",

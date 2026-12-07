@@ -48,46 +48,43 @@
       "p2": "Its goal is to turn tacit expertise into explicit knowledge, without forcing the user to write complete documentation."
     },
     "usage": {
-      "title": "A 4-step journey"
+      "title": "A journey in 3 simple steps"
     },
     "how": {
-      "subtitle": "A 4-step journey.",
+      "subtitle": "A journey in 3 simple steps.",
+      "ariaLabel": "Three-step user journey",
       "detailsToggle": "View key points",
-      "nodeLabelDiscover": "Discovery",
-      "nodeLabelPlan": "Interview",
-      "nodeLabelInterview": "Validation",
-      "nodeLabelSummary": "Sharing",
-      "step1Title": "Step 1 - Discovery",
-      "step1Intro": "Start by clarifying the topic and its scope before beginning the interview.",
-      "step1Point1": "Define the expertise, experience, or process you want to document.",
-      "step1Point2": "EMA asks a few questions to better understand your intent and context.",
-      "step1Point3": "EMA then proposes a work plan that structures the main topics to explore.",
-      "step2Title": "Step 2 - Interview",
-      "step2Intro": "Deepen your expertise through a guided and natural conversation.",
-      "step2Point1": "Answer the questions suggested by EMA or discuss your topic freely.",
-      "step2Point2": "EMA takes notes, structures the collected information, and analyzes the files you add.",
-      "step2Point3": "Review the interview summary and correct it if needed.",
-      "step3Title": "Step 3 - Validation",
-      "step3Intro": "Make sure the collected knowledge faithfully reflects your expertise.",
-      "step3Point1": "Question EMA to verify its understanding of your expertise.",
-      "step3Point2": "Confirm the accurate information and correct anything that needs to be adjusted.",
-      "step3Point3": "Complete any missing elements so you end up with reliable knowledge ready to be shared.",
-      "step4Title": "Step 4 - Sharing",
-      "step4Intro": "Make your expertise accessible to the people who need it.",
-      "step4Point1": "Share an expertise or a group of expertise items with the people you choose.",
-      "step4Point2": "Authorized people can question EMA to access the shared knowledge.",
-      "step4Point3": "Keep enriching your memory by documenting and sharing new expertise."
+      "nodeLabelDiscover": "Document",
+      "nodeLabelPlan": "Publish",
+      "nodeLabelSummary": "Share",
+      "step1Title": "Step 1 - Document",
+      "step1Intro": "Document your expertise through an interview guided by EMA.",
+      "step1Point1": "Define the topic, expertise, or process to transmit.",
+      "step1Point2": "Answer EMA's questions and add useful documents.",
+      "step1Point3": "Review the summaries to obtain structured, reliable expertise.",
+      "step2Title": "Step 2 - Publish",
+      "step2Intro": "Publish the expertise profile to EMA's searchable memory.",
+      "step2Point1": "Validate the final expertise profile.",
+      "step2Point2": "Publish the retained knowledge so it can be queried.",
+      "step2Point3": "Keep the expertise current as needed.",
+      "step3Title": "Step 3 - Share",
+      "step3Intro": "Make your expertise accessible to the people who need it.",
+      "step3Point1": "Share an expertise item or group with authorized people.",
+      "step3Point2": "Authorized users can question EMA about the shared knowledge.",
+      "step3Point3": "Adjust or revoke access at any time."
     },
     "faq": {
       "title": "FAQ",
-      "q1": "Can we capture all types of expertise?",
-      "a1": "Yes. EMA uses its analysis capabilities and general knowledge to suggest a work plan adapted to your domain, your expertise, and what you want to document.",
-      "q2": "Can we share a group of expertise items?",
-      "a2": "Yes. Group your expertise by theme and then share the group. The person receiving the invitation can ask EMA questions about the full set of knowledge in that theme by selecting the group. They can also select a specific expertise for more targeted answers.",
-      "q3": "Can we attach different kinds of documents?",
-      "a3": "Yes. Whether they are PDF, Word, text, or Excel documents, EMA can extract relevant information and add it to its knowledge base. You can also attach forms or other reference documents to enrich the shared expertise and help the people who consult it.",
-      "q4": "Are the documents and information secure?",
-      "a4": "Yes. Information and files are stored on a secure platform. You control who you share your knowledge with and can revoke access at any time. That way, you keep control of your expertise, your documents, and who can access them."
+      "q1": "How long does it take to document expertise?",
+      "a1": "It depends on the complexity, but EMA progresses by topic and lets users resume an interview in progress. Expertise can usually be structured through a few focused sessions.",
+      "q2": "Can an already published expertise be resumed or updated?",
+      "a2": "Yes. Expertise can be completed, corrected, and republished without restarting the entire process.",
+      "q3": "Can EMA answer using multiple expertise items?",
+      "a3": "Yes. Expertise items can be grouped to enable searching across a collection of knowledge.",
+      "q4": "What happens when someone leaves the organization?",
+      "a4": "Published expertise remains available according to the organization's access permissions, supporting operational continuity and knowledge transfer.",
+      "q5": "Does EMA replace human experts?",
+      "a5": "No. EMA supports knowledge capture, organization, and consultation. Human experts remain responsible for validating information and making decisions."
     },
     "video": {
       "title": "Video Presentation",
@@ -119,7 +116,8 @@
         "feature1": "Up to 100 sessions",
         "feature2": "Unlimited expertise sharing",
         "feature3": "Priority support",
-        "feature4": "Total file storage: 2 GB"
+        "feature4": "Total file storage: 2 GB",
+        "feature5": "AI usage billed based on consumption"
       },
       "enterprise": {
         "name": "Enterprise",
@@ -127,7 +125,8 @@
         "description": "For large organizations.",
         "feature1": "Custom roles and permissions",
         "feature2": "Team collaboration",
-        "feature3": "EMA integrations with Slack, Teams, Google Workspace"
+        "feature3": "EMA integrations with Slack, Teams, and MCP servers",
+        "feature4": "AI usage billed based on consumption"
       },
       "pilotTitle": "Pilot Program",
       "title": "Pilot Program",
