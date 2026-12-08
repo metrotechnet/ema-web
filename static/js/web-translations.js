@@ -2,7 +2,7 @@
 // LANDING PAGE I18N & START FLOW
 // ===================================
 
-const START_URL = "https://imx-ema-main.web.app/";
+const START_URL = "https://imx-ema-dev.web.app/";
 
 function buildStartUrl(lang) {
     const url = new URL(START_URL);
@@ -11,7 +11,7 @@ function buildStartUrl(lang) {
 }
 
 function buildLoginUrl(lang) {
-    const url = new URL("https://imx-ema-main.web.app/login.html");
+    const url = new URL("https://imx-ema-dev.web.app/login.html");
     url.searchParams.set("lang", lang);
     return url.toString();
 }
