@@ -119,7 +119,8 @@
         "feature2": "Partage d’expertise illimité",
         "feature3": "Support prioritaire",
         "feature4": "Stockage total des fichiers : 2 Go",
-        "feature5": "Utilisation de l’IA facturée selon la consommation"
+        "aiIncluded": "10 $ d’usage IA inclus par mois",
+        "feature5": "Usage IA au-delà du montant inclus facturé en sus"
       },
       "enterprise": {
         "name": "Entreprise",

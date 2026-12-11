@@ -117,7 +117,8 @@
         "feature2": "Compartición de experiencia ilimitada",
         "feature3": "Soporte prioritario",
         "feature4": "Almacenamiento total de archivos: 2 GB",
-        "feature5": "Uso de IA facturado según el consumo"
+        "aiIncluded": "10 $ de uso de IA incluidos al mes",
+        "feature5": "El uso de IA que supere el monto incluido se factura aparte"
       },
       "enterprise": {
         "name": "Enterprise",

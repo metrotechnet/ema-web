@@ -117,7 +117,8 @@
         "feature2": "Unlimited expertise sharing",
         "feature3": "Priority support",
         "feature4": "Total file storage: 2 GB",
-        "feature5": "AI usage billed based on consumption"
+        "aiIncluded": "$10 of AI usage included per month",
+        "feature5": "AI usage beyond the included amount billed extra"
       },
       "enterprise": {
         "name": "Enterprise",
