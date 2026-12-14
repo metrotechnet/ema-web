@@ -111,25 +111,38 @@
       "pilotFeature5": "Possibilité de contribuer aux prochaines fonctionnalités.",
       "pilotContact": "Intéressé ? Contactez-nous à <a href=\"mailto:info@imxtech.ca\">info@imxtech.ca</a>.",
       "pilotCta": "Postuler au projet pilote",
-      "pro": {
-        "name": "Pro",
-        "price": "29 $",
-        "description": "Idéal pour les équipes en croissance.",
-        "feature1": "Jusqu’à {{MAX_SESSION_PRO}} sessions",
-        "feature2": "Partage d’expertise illimité",
-        "feature3": "Support prioritaire",
-        "feature4": "Stockage total des fichiers : 2 Go",
-        "aiIncluded": "10 $ d’usage IA inclus par mois",
-        "feature5": "Usage IA au-delà du montant inclus facturé en sus"
-      },
-      "enterprise": {
-        "name": "Entreprise",
-        "price": "Contactez-nous",
-        "description": "Pour les grandes organisations.",
-        "feature1": "Rôles et permissions personnalisés",
-        "feature2": "Collaboration en équipe",
-        "feature3": "Intégrations d’EMA avec Slack, Teams et serveurs MCP",
-        "feature4": "Utilisation de l’IA facturée selon la consommation"
+      "perMonth": "/ mois",
+      "perUserPerMonth": "/ utilisateur / mois",
+      "licenses": {
+        "title": "Licences et crédits",
+        "lead": "Un modèle simple : des licences mensuelles et un pool de crédits EMA partagé par toute votre organisation.",
+        "org": {
+          "name": "Espace organisationnel",
+          "price": "49 $",
+          "description": "La base de votre organisation.",
+          "feature1": "500 crédits EMA inclus chaque mois",
+          "feature2": "Base de connaissances centralisée",
+          "feature3": "Crédits mutualisés entre tous les membres",
+          "feature4": "Console de gestion et suivi de la consommation"
+        },
+        "contributor": {
+          "name": "Contributeur",
+          "price": "29 $",
+          "description": "Pour ceux qui partagent leur expertise.",
+          "feature1": "500 crédits EMA ajoutés au pool chaque mois",
+          "feature2": "Entrevues guidées et fiches d'expertise",
+          "feature3": "Entrevues vocales en temps réel",
+          "feature4": "Support prioritaire"
+        },
+        "learner": {
+          "name": "Apprenant",
+          "price": "5 $",
+          "description": "Pour ceux qui consultent l'expertise.",
+          "feature1": "100 crédits EMA ajoutés au pool chaque mois",
+          "feature2": "Consultation des fiches d'expertise",
+          "feature3": "Questions à l'assistant EMA"
+        },
+        "creditsNote": "Les crédits EMA mesurent la consommation d'IA. Quota mensuel de l'organisation = 500 + (500 × contributeurs) + (100 × apprenants). Les crédits inutilisés ne sont pas reportés ; au-delà du quota, les crédits supplémentaires sont facturés 0,02 $ CAD chacun."
       }
     },
     "emailChangeConfirm": {

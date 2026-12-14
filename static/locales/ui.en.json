@@ -97,38 +97,7 @@
       "p2": "Teams can better compare practices, identify gray zones, and preserve learnings from real-world experience."
     },
     "plans": {
-      "legacyTitle": "Plans",
-      "legacyLead": "Compare available plans.",
       "perMonth": "/ month",
-      "trial": {
-        "name": "Trial",
-        "price": "$0",
-        "description": "Ideal for testing the platform.",
-        "feature1": "5 interviews / sessions",
-        "feature2": "Unlimited expertise sharing",
-        "feature3": "Community support",
-        "feature4": "Total file storage: 500 MB"
-      },
-      "pro": {
-        "name": "Pro",
-        "price": "$29",
-        "description": "Ideal for growing teams.",
-        "feature1": "Up to 100 sessions",
-        "feature2": "Unlimited expertise sharing",
-        "feature3": "Priority support",
-        "feature4": "Total file storage: 2 GB",
-        "aiIncluded": "$10 of AI usage included per month",
-        "feature5": "AI usage beyond the included amount billed extra"
-      },
-      "enterprise": {
-        "name": "Enterprise",
-        "price": "Contact us",
-        "description": "For large organizations.",
-        "feature1": "Custom roles and permissions",
-        "feature2": "Team collaboration",
-        "feature3": "EMA integrations with Slack, Teams, and MCP servers",
-        "feature4": "AI usage billed based on consumption"
-      },
       "pilotTitle": "Pilot Program",
       "title": "Pilot Program",
       "lead": "We are looking for companies to test EMA.",
@@ -142,7 +111,39 @@
       "pilotFeature4": "Evaluation of results with your team.",
       "pilotFeature5": "Opportunity to contribute to upcoming features.",
       "pilotContact": "Interested? Contact us at <a href=\"mailto:info@imxtech.ca\">info@imxtech.ca</a>.",
-      "pilotCta": "Apply to the pilot program"
+      "pilotCta": "Apply to the pilot program",
+      "perUserPerMonth": "/ user / month",
+      "licenses": {
+        "title": "Licenses & credits",
+        "lead": "A simple model: monthly licenses and a pool of EMA credits shared across your whole organization.",
+        "org": {
+          "name": "Organization space",
+          "price": "$49",
+          "description": "The foundation of your organization.",
+          "feature1": "500 EMA credits included every month",
+          "feature2": "Centralized knowledge base",
+          "feature3": "Credits pooled across all members",
+          "feature4": "Management console and usage tracking"
+        },
+        "contributor": {
+          "name": "Contributor",
+          "price": "$29",
+          "description": "For those who share their expertise.",
+          "feature1": "500 EMA credits added to the pool every month",
+          "feature2": "Guided interviews and expertise reports",
+          "feature3": "Real-time voice interviews",
+          "feature4": "Priority support"
+        },
+        "learner": {
+          "name": "Learner",
+          "price": "$5",
+          "description": "For those who consult the expertise.",
+          "feature1": "100 EMA credits added to the pool every month",
+          "feature2": "Access to expertise reports",
+          "feature3": "Questions to the EMA assistant"
+        },
+        "creditsNote": "EMA credits measure AI consumption. Monthly organization quota = 500 + (500 × contributors) + (100 × learners). Unused credits do not roll over; beyond the quota, extra credits are billed at CAD $0.02 each."
+      }
     },
     "emailChangeConfirm": {
       "pageTitle": "Confirm email change | EMA",

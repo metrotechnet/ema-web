@@ -97,38 +97,7 @@
       "p2": "Los equipos pueden comparar mejor las prácticas, detectar zonas grises y preservar aprendizajes surgidos de la experiencia real."
     },
     "plans": {
-      "legacyTitle": "Planes",
-      "legacyLead": "Compara los planes disponibles.",
       "perMonth": "/ mes",
-      "trial": {
-        "name": "Prueba",
-        "price": "0 $",
-        "description": "Ideal para probar la plataforma.",
-        "feature1": "5 entrevistas / sesiones",
-        "feature2": "Compartición de experiencia ilimitada",
-        "feature3": "Soporte comunitario",
-        "feature4": "Almacenamiento total de archivos: 500 MB"
-      },
-      "pro": {
-        "name": "Pro",
-        "price": "29 $",
-        "description": "Ideal para equipos en crecimiento.",
-        "feature1": "Hasta 100 sesiones",
-        "feature2": "Compartición de experiencia ilimitada",
-        "feature3": "Soporte prioritario",
-        "feature4": "Almacenamiento total de archivos: 2 GB",
-        "aiIncluded": "10 $ de uso de IA incluidos al mes",
-        "feature5": "El uso de IA que supere el monto incluido se factura aparte"
-      },
-      "enterprise": {
-        "name": "Enterprise",
-        "price": "Contáctanos",
-        "description": "Para grandes organizaciones.",
-        "feature1": "Roles y permisos personalizados",
-        "feature2": "Colaboración en equipo",
-        "feature3": "Integraciones de EMA con Slack, Teams y servidores MCP",
-        "feature4": "Uso de IA facturado según el consumo"
-      },
       "pilotTitle": "Proyecto piloto",
       "title": "Proyecto piloto",
       "lead": "Estamos buscando empresas para probar EMA.",
@@ -142,7 +111,39 @@
       "pilotFeature4": "Evaluación de resultados con tu equipo.",
       "pilotFeature5": "Posibilidad de contribuir a las próximas funciones.",
       "pilotContact": "¿Te interesa? Contáctanos en <a href=\"mailto:info@imxtech.ca\">info@imxtech.ca</a>.",
-      "pilotCta": "Postular al proyecto piloto"
+      "pilotCta": "Postular al proyecto piloto",
+      "perUserPerMonth": "/ usuario / mes",
+      "licenses": {
+        "title": "Licencias y créditos",
+        "lead": "Un modelo simple: licencias mensuales y un fondo de créditos EMA compartido por toda su organización.",
+        "org": {
+          "name": "Espacio organizacional",
+          "price": "49 $",
+          "description": "La base de su organización.",
+          "feature1": "500 créditos EMA incluidos cada mes",
+          "feature2": "Base de conocimientos centralizada",
+          "feature3": "Créditos compartidos entre todos los miembros",
+          "feature4": "Consola de gestión y seguimiento del consumo"
+        },
+        "contributor": {
+          "name": "Contribuidor",
+          "price": "29 $",
+          "description": "Para quienes comparten su experiencia.",
+          "feature1": "500 créditos EMA añadidos al fondo cada mes",
+          "feature2": "Entrevistas guiadas y fichas de experiencia",
+          "feature3": "Entrevistas de voz en tiempo real",
+          "feature4": "Soporte prioritario"
+        },
+        "learner": {
+          "name": "Aprendiz",
+          "price": "5 $",
+          "description": "Para quienes consultan la experiencia.",
+          "feature1": "100 créditos EMA añadidos al fondo cada mes",
+          "feature2": "Consulta de fichas de experiencia",
+          "feature3": "Preguntas al asistente EMA"
+        },
+        "creditsNote": "Los créditos EMA miden el consumo de IA. Cuota mensual de la organización = 500 + (500 × contribuidores) + (100 × aprendices). Los créditos no utilizados no se acumulan; más allá de la cuota, los créditos adicionales se facturan a 0,02 $ CAD cada uno."
+      }
     },
     "emailChangeConfirm": {
       "pageTitle": "Confirmar cambio de correo | EMA",

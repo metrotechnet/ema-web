@@ -673,6 +673,21 @@ h1 {
     color: #0f7e58;
 }
 
+/* License model cards: organization space / contributor / learner. */
+.plan-card-org h3 {
+    background: rgba(118, 75, 162, 0.16);
+    border-color: rgba(118, 75, 162, 0.38);
+    color: #5f2e8c;
+    width: auto;
+    min-width: 7.5rem;
+}
+
+.plan-card-learner h3 {
+    background: rgba(34, 176, 125, 0.14);
+    border-color: rgba(34, 176, 125, 0.38);
+    color: #0f7e58;
+}
+
 .plan-card-pro h3 {
     background: rgba(67, 56, 202, 0.14);
     border-color: rgba(67, 56, 202, 0.34);
