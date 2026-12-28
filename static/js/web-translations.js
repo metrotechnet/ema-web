@@ -126,7 +126,7 @@ function applyI18n(lang, dict = {}) {
     }
 
     const videoEmbedFrame = document.querySelector(".video-embed iframe");
-    if (videoEmbedFrame instanceof HTMLIFrameElement) {
+    if (videoEmbedFrame instanceof HTMLIFrameElement && !videoEmbedFrame.closest("[hidden]")) {
         const videoId = lang === "fr"
             ? "GQ1OaBxLc4A"
             : (lang === "es" ? "zcbWV8s8Yeg" : "lIYxp0PdyME");
