@@ -110,11 +110,6 @@ function applyI18n(lang, dict = {}) {
         topbarLanguageSelector.value = lang;
     }
 
-    const heroStartLink = document.getElementById("hero-start-link");
-    if (heroStartLink) {
-        heroStartLink.setAttribute("href", buildLoginUrl(lang));
-    }
-
     const usageStartLink = document.getElementById("usage-start-link");
     if (usageStartLink) {
         usageStartLink.setAttribute("href", buildStartUrl(lang));
